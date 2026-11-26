@@ -261,6 +261,7 @@ bash scripts/fetch_public_data.sh
 - [plascad](https://github.com/David-OConnor/plascad) : Design software for plasmid (vector) and primer creation and validation. Edit plasmids, perform PCR-based cloning, digest and ligate DNA fragments, and display details about expressed proteins. Integrates with online resources like NCBI and PDB.
 
 ##### TUI
+- [alen](https://github.com/jakobnissen/alen) : Simple terminal alignment viewer
 - [seqtui](https://github.com/ranwez-search/SeqTUI) : A fast terminal-based viewer and command-line toolkit for molecular sequences (DNA, AA). View, translate, convert (to FASTA), and combine sequences aligned or not — all from the terminal.
 
 ##### other
