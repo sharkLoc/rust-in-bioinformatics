@@ -193,6 +193,7 @@ bash scripts/fetch_public_data.sh
 
 - [impg](https://github.com/pangenome/impg) : implicit pangenome graph
 - [panacus](https://github.com/marschall-lab/panacus) : Panacus is a tool for computing statistics for GFA-formatted pangenome graphs
+- [seqrush](https://github.com/pangenome/seqrush) : online variation graph induction
 
 ##### phylogenomics
 
