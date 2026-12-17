@@ -41,6 +41,7 @@ bash scripts/fetch_public_data.sh
 - [mapAD](https://github.com/mpieva/mapAD) : An aDNA aware short-read mapper
 - [perbase](https://github.com/sstadick/perbase) : Per-base per-nucleotide depth analysis
 - [rustybam](https://github.com/mrvollger/rustybam) : bioinformatics toolkit in rust
+- [samx](https://github.com/ravishar313/samx) : A fast, single-binary, drop-in replacement for samtools 1.25 in Rust — native on Windows, macOS, and Linux
 
 ##### csv
 
