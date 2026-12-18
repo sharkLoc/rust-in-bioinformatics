@@ -90,6 +90,7 @@ bash scripts/fetch_public_data.sh
 
 ##### fastq
 
+- [Badread](https://github.com/rrwick/Badread) : a long read simulator that can imitate many types of read problems
 - [BioFastq-a](https://github.com/DilaDeniz/BioFastq-a) : High-performance FASTQ/FASTA quality analysis tool written in Rust — HTML reports, adapter trimming, k-mer analysis, N50/N90, duplication estimation, and real-time TUI
 - [deacon](https://github.com/bede/deacon) : Fast (host) DNA sequence filtering 
 - [fasten](https://github.com/lskatz/fasten) : 👷 Fasten toolkit, for streaming operations on fastq files
